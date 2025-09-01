@@ -1,0 +1,62 @@
+
+.subchild-1{
+    display: inline-block;
+    position: relative;
+    width: 350px;
+}
+/* .subchild-2{
+    display: inline-block;
+    position: relative;
+    width: 250px;
+}
+
+.subchild-3{
+    display: inline-block;
+    position: relative;
+    width: 250px;
+}
+.subchild-4{
+    display: inline-block;
+    position: relative;
+    width: 250px;
+} */
+.subchild-5{
+     display: inline-block;
+    position: relative;
+    width: 350px;
+}
+
+
+h5{
+    
+    position: absolute;
+    background-color: black;
+    color: white;
+    top: 0px;
+    padding: 10px;
+    margin: 0px;
+}
+img{
+    width: 100%;
+}
+.main{
+    position: relative;
+    padding: 10px;
+}
+h1{
+    top: 0px;
+    margin: 0px;
+    position: absolute;
+    color: white;
+    align-items: center;
+    padding: 400px 200px 400px 600px ;
+}
+span{
+    background-color: rgb(42, 33, 33);
+    color: white;
+    padding: 10px;
+}
+.container{
+    padding: 10px;
+    
+}
